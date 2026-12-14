@@ -1,0 +1,12 @@
+{
+  "name": "dataoil",
+  "owner": { "name": "DataOil SRL", "email": "soporte@dataoil.com.ar" },
+  "description": "Conectores y skills de DataOil para asistentes de IA.",
+  "plugins": [
+    {
+      "name": "datawallet",
+      "source": "./plugins/datawallet",
+      "description": "DataWallet Connect To IA: consulta de sólo lectura sobre los datos de la estación, con skills de análisis en español."
+    }
+  ]
+}
