@@ -1,0 +1,17 @@
+{
+  "name": "datawallet",
+  "version": "1.0.0",
+  "description": "DataWallet Connect To IA: datos de la estación de servicio, sólo lectura.",
+  "contextFileName": "GEMINI.md",
+  "settings": [
+    { "name": "URL del puente", "description": "La de Configuración → Conexiones IA, terminada en /mcp.", "envVar": "DW_URL" },
+    { "name": "Token de la conexión", "description": "dwai_… de Configuración → Conexiones IA.", "envVar": "DW_TOKEN", "sensitive": true }
+  ],
+  "mcpServers": {
+    "datawallet": {
+      "httpUrl": "${DW_URL}",
+      "headers": { "Authorization": "Bearer ${DW_TOKEN}" },
+      "timeout": 60000
+    }
+  }
+}
