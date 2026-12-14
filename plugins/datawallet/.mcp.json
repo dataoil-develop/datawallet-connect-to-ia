@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "datawallet": {
+      "type": "http",
+      "url": "${user_config.url_puente}",
+      "headers": { "Authorization": "Bearer ${user_config.token}" },
+      "timeout": 60000
+    }
+  }
+}
