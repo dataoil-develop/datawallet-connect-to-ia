@@ -1,0 +1,24 @@
+{
+  "name": "datawallet",
+  "version": "1.0.0",
+  "description": "DataWallet Connect To IA: consulta de sólo lectura sobre los datos de la estación y cinco skills de análisis en español.",
+  "author": { "name": "DataOil SRL", "email": "soporte@dataoil.com.ar" },
+  "homepage": "https://dataoil.com.ar/privacidad/connect-to-ia",
+  "license": "UNLICENSED",
+  "keywords": ["estacion de servicio", "combustible", "datawallet"],
+  "userConfig": {
+    "url_puente": {
+      "type": "string",
+      "title": "URL del puente",
+      "description": "La que muestra Configuración → Conexiones IA al crear la conexión, terminada en /mcp.",
+      "required": true
+    },
+    "token": {
+      "type": "string",
+      "title": "Token de la conexión (dwai_…)",
+      "description": "Se genera en Configuración → Conexiones IA y vale hasta la fecha elegida al crearla y se muestra una sola vez.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}
