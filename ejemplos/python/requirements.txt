@@ -1,0 +1,18 @@
+# ejemplos/python/requirements.txt · CTIA-3.14 (§83.14)
+#
+# SDK oficial de MCP para Python, con la versión FIJA con la que se verificó
+# consulta.py. Se sube sólo con una release del repo, después de volver a
+# correr P-3.21 (lista herramientas, devuelve contexto_estacion y termina con
+# código de salida 0).
+#
+# Requiere Python >= 3.10 (lo exige mcp 2.2.0). httpx viene con el SDK.
+#
+# Uso:
+#   python -m venv .venv
+#   .venv\Scripts\Activate.ps1           (Windows)   |   source .venv/bin/activate   (macOS/Linux)
+#   pip install -r requirements.txt
+#   $env:DW_URL   = "https://<cliente>.ia.dataoil.com.ar/mcp"      (Camino B: http://<HOST-ESTACION>:<PUERTO>/mcp)
+#   $env:DW_TOKEN = "<TOKEN-DE-CFG-IA1>"
+#   python consulta.py
+
+mcp==2.2.0
