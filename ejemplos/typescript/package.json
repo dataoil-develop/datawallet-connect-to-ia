@@ -1,0 +1,19 @@
+{
+  "name": "datawallet-ejemplo-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CTIA-3.14 · Cliente MCP mínimo contra el puente DataWallet Connect To IA (sólo lectura). Token y URL por variables de entorno DW_URL y DW_TOKEN.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "consulta": "tsx consulta.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/client": "2.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0"
+  }
+}
