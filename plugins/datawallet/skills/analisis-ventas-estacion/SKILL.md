@@ -37,7 +37,8 @@ description: Analiza ventas de combustible en DataWallet (totales, evolución, p
   su banda (`banda_lo` a `banda_hi`). Si la banda incluye el 0, el cambio no
   se distingue del ruido: decilo así. Si `delta_ajustada_pct.datos_insuficientes` es true, no
   hay historia para ajustar: decilo y, si sirve, mostrá la diferencia cruda
-  aclarando que no está ajustada.
+  aclarando que no está ajustada. Por defecto `datos` trae sólo los días atípicos; para ver día por día dónde
+  está la diferencia, pasá `serie: "completa"`.
 - **No mezcles tipos de operación** en un promedio.
 - **Si `_meta` trae una `nota`** (degradación de granularidad, truncado),
   seguila antes de concluir.
