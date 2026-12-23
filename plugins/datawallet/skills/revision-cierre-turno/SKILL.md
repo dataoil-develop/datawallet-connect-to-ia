@@ -18,6 +18,9 @@ totales no se comparan con los de `ventas_*`.
    - uno puntual: `cierres_listar` para ubicarlo, después `cierre_detalle`;
    - una serie: `cierres_listar` con el rango; detalle sólo de los que se
      destaquen.
+   - en una serie de cierres, pedí sólo los bloques que la pregunta necesita con
+     `secciones` (por ejemplo `secciones: ["por_tipo_pago"]`). Sin `secciones`,
+     `cierre_detalle` devuelve todos los bloques y cada cierre cuesta varias veces más.
 3. **Qué tiene que cerrar dentro de un cierre**: el total por producto contra
    la suma de sus mangueras; el total por tipo de pago contra el total
    general; el volumen de los totalizadores (diferencia entre lectura final e
